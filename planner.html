@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Planner · Study Zone</title><link rel="stylesheet" href="style.css"><script src="app.js"></script></head><body data-page="planner"><main>
+<div class="win"><h2>Auto-generate a study plan</h2><div><p>Write one topic per line. Topics are spread evenly from your start date until the day before the exam, with a final review on the last day.</p><div class="row"><select id="gs"></select><label>Start <input id="g1" type="date"></label><label>Exam <input id="g2" type="date"></label></div><textarea id="topics" placeholder="Chapter 1&#10;Chapter 2&#10;Practice exam"></textarea><button class="btn" id="gen">Generate plan</button></div></div>
+<div class="win"><h2>Add a single study block</h2><div class="row"><select id="s"></select><input id="t" placeholder="Topic"><input id="d" type="date"><button class="btn" id="add">Add block</button></div></div>
+<div class="win"><h2>My plan</h2><div id="list"></div></div>
+</main></body></html>
